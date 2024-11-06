@@ -1,1 +1,0 @@
-Louie is a character who requires a lot of setup, but is fast, light, and repetitive small attacks.
