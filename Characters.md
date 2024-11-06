@@ -1,0 +1,1 @@
+These are the playable characters that are playable in Stuffie Smash.
